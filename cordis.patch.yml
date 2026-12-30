@@ -1,0 +1,9 @@
+- insert:
+    - id: plugin-handoff-mem
+      name: dsh-plugin-handoff-mem
+      config:
+        role: "auto"
+        cooldownSec: 900
+        maxPromptChars: 1500
+        autoWakeup: true
+        autoSentinel: true

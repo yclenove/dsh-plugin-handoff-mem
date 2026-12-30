@@ -1,0 +1,65 @@
+{
+  "name": "dsh-plugin-handoff-mem",
+  "version": "0.2.0",
+  "description": "DeepSeek Harness (DSH) Cordis plugin bridging handoff-mem: state-machine cold memory, 4D cache-aware session sentinel, and 6 orthogonal handoff tools.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "license": "MIT",
+  "author": "yclenove",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "ai-agent",
+    "mcp",
+    "session-handoff",
+    "memory"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yclenove/dsh-plugin-handoff-mem.git"
+  },
+  "homepage": "https://github.com/yclenove/dsh-plugin-handoff-mem#readme",
+  "bugs": {
+    "url": "https://github.com/yclenove/dsh-plugin-handoff-mem/issues"
+  },
+  "dependencies": {},
+  "peerDependencies": {
+    "@deepseek-ai/dsh": ">=0.4.0",
+    "@deepseek-ai/cordis": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh": {
+      "optional": true
+    },
+    "@deepseek-ai/cordis": {
+      "optional": true
+    }
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
